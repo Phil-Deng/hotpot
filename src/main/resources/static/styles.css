@@ -53,3 +53,13 @@ button:focus-visible,a:focus-visible,[role=button]:focus-visible{outline:3px sol
 
 .acceptance-result{margin-top:12px;border-top:1px solid var(--line);padding-top:12px;min-width:0}.acceptance-result summary{cursor:pointer;color:var(--green);font-size:13px;font-weight:700}.acceptance-result p{font-size:12px;color:var(--muted);margin:10px 0}.acceptance-result table{min-width:480px}.acceptance-result td,.acceptance-result th{white-space:nowrap}
 .acceptance-tabs{display:flex;gap:10px;margin-top:24px}.acceptance-tabs button{display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid #d9c7b0;border-radius:8px;background:#fffdf9;color:#76604b;padding:11px 20px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}.acceptance-tabs button.active{background:#68472f;border-color:#68472f;color:#fff}.acceptance-tabs button span{border-radius:12px;background:rgba(128,100,70,.12);padding:2px 7px;font-size:12px}.acceptance-tabs button.active span{background:rgba(255,255,255,.2)}.acceptance-tabs button:focus-visible{outline:2px solid #a47a4d;outline-offset:3px}@media(max-width:680px){.acceptance-tabs{margin-top:18px}.acceptance-tabs button{flex:1;padding:10px 12px}}
+
+/* Keep quantity entry usable with the mobile keyboard open. */
+@media(max-width:680px){
+.acceptance-table .receive,.stock-panel .count{width:100%;max-width:100px;min-width:0;min-height:44px;padding:8px;box-sizing:border-box;font-size:16px}
+.acceptance-table td:nth-child(3) small{display:block;margin-top:4px;white-space:normal;overflow-wrap:anywhere}
+.day-card .day-heading .acceptance-meta{white-space:normal;overflow-wrap:anywhere;line-height:1.6}
+.stock-panel .table-wrap table{min-width:0;table-layout:fixed}
+.stock-panel th,.stock-panel td{padding:10px 6px;white-space:normal;overflow-wrap:anywhere}
+.stock-panel td small{display:block;margin-top:4px}
+}
